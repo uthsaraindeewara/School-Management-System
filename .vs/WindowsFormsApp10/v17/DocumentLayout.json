@@ -1,0 +1,519 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\cs\\WindowsFormsApp10\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|d:\\cs\\windowsformsapp10\\windowsformsapp10\\viewstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\viewstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\welcome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\welcome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\welcome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\welcome.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:WindowsFormsApp10\\Home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\login.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\crystalreport6.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\crystalreport6.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\unsuccessmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\unsuccessmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\unsuccessmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\unsuccessmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\successmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\successmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\successmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\successmessage.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\crystalreport6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\crystalreport6.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\addmarks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\addmarks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\viewstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\viewstudents.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\crystalreport4.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\crystalreport4.resx||{FF4D6ACA-9352-4A5F-821E-F4D6EBDCAB11}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\addstudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddStudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:WindowsFormsApp10\\AddStudent.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\crystalreport5.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\crystalreport5.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\home.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\studentreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\studentreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\addmarks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\addmarks.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\addteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\addteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\addteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\addteacher.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\addclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\addclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\crystalreport4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\crystalreport4.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\crystalreport4.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\crystalreport4.rpt||{C0EF7560-990E-4D61-B970-65A6096B6866}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\addclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\addclass.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}|Form"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\addclass.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\addclass.designer.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\report.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|D:\\cs\\WindowsFormsApp10\\windowsformsapp10\\studentreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{A221BC44-519E-40D9-BFAF-90E86A010429}|WindowsFormsApp10\\WindowsFormsApp10.csproj|solutionrelative:windowsformsapp10\\studentreports.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 13,
+          "Children": [
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{eefa5220-e298-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "Welcome.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Welcome.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\Welcome.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Welcome.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\Welcome.cs",
+              "ViewState": "AQIAABQAAAAAAAAAAAA2wCMAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-23T14:39:21.918Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Welcome.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Welcome.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\Welcome.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Welcome.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\Welcome.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-23T14:23:19.308Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "Login.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Login.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\Login.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Login.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\Login.cs",
+              "ViewState": "AQIAAA8AAAAAAAAAAAAswBYAAABTAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-23T13:32:46.316Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Home.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Home.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\Home.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Home.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\Home.cs",
+              "ViewState": "AQIAAF8AAAAAAAAAAAAmwGkAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-26T06:44:37.993Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Login.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Login.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\Login.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Login.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\Login.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-23T13:21:49.769Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "CrystalReport6.rpt",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\CrystalReport6.rpt",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\CrystalReport6.rpt",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\CrystalReport6.rpt",
+              "RelativeToolTip": "WindowsFormsApp10\\CrystalReport6.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPdSURBVDhPrZRbaBxVGMf/c9nd2Vuyu9nN5m7aStI2oWtSCBgtWgj10oe2D2Le1FRRBBEk\u002BCJo8amIIL5U0BfFF6mFalOs0CdrWqhJNkmTUEyyzaXuJpvsdXZ2dnauntmdbJvEvvkb/pxvZr7vP\u002Bec\u002BTj4XzEMg7LCCj39z7/y6vC7n1m3T2RtaWHi8ncXP7Bud8FaYwVPnS94pPeZgcihIBiGBkWuvfyzXcC0P9SsKrJ08\u002Br3XxbymaT1qgJjjRXaOrsiz518\u002BdyJSCv8Xid8HgcCXo7Ej1QQZciGrf7EswN9W\u002BlMLpva3hCLfNayAG2NNcw50RSFYklBtiAhs0diWYXXZcfxo23O4fMfXewbHHrNWx8IV6v/w7AGcSa\u002B\u002B0VebeVEXBuPgSezPT383qdDZ98YrRY9YYYmDKlm6KpkWsLvxhg2qTjaw14M9rRg4EgTBntbcKCtwel2OzmrbLchRUxoYmBe5kjTNAS6gHvGLK4LV/FD/lssUBMIB9xosuThbOSjj2z2GJr7txNTyGgpLGl/Y5G6j/viPH4VruAX4WfMKzOVD5qzN/Meh2ZcjRxRHZGPste7dIOGphuQjCKiUhTjpXFojAyH7oCmabjJ38Cl9FfIKCkYlLbPkG0\u002Bc/lFQI\u002BQOEg1cpGlDYP8TQVjxetYLi9DhYZcKYdCloeqqSQViKYn8f7GCL4\u002BdolsjrPqZMF\u002B8\u002BExV1lRfGleaY5tlP0zqzIu/JQC6\u002BtCOryCXDgKw6OD1hhIs2WU4xI6mjsx\u002BvrHaORCyFCCZVWFVgtri7qw/mebt3Br4BC73NPBIZGWEVsM4uFsL9KrByGyAkkkWxFX0cf24/zRt/FC6CQ8Ns\u002B\u002BJTM5tX47OrOwSp6vdbb6Q4c73Kc4O4tYUkN6MwRKDsLuT0HMJ/CU1I43B0bw1tBIxcjUZlpAdGpqYvavWzcqhrH524jN39FFxVZk65qebm1uOHeqP4BkXsc2r0NM\u002BWE8OAy7L4rPX/oEZyJnwZI22WmvZKaE6ejkxPTdqmGtbebu/oa529dgt7FwO\u002B3obnGgI2iDi2PgdzRg9MAFdLl6YZBcilSZKzXbj5whtVYzqRlKRR6lYp4kUzBbJ1cCNFJZ72Hhd9sRtIXB6nboul5b7uPaoWZoompAtghMLEuIZwxyhDFoD9LoDqvI8SISKQFxcnytb/E1lWS1cpjssOs8pGiGVw37yty61Ej\u002BC9cZouBlVTHoKKTWE7liOsvL0EpaucSbK6\u002BR2kqsWeFuw5YAN336eOCLsqK\u002BIxSl7rwgI54UZhaWtn9cXElOKqr28N6dMX7qjyuKVbIH4F/CwpxOdjf1iQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2024-08-23T07:42:52.189Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "UnsuccessMessage.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\UnsuccessMessage.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\UnsuccessMessage.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\UnsuccessMessage.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\UnsuccessMessage.cs",
+              "ViewState": "AQIAAA0AAAAAAAAAAAAgwCEAAAAbAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-20T07:52:45.241Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 8,
+              "Title": "UnsuccessMessage.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\UnsuccessMessage.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\UnsuccessMessage.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\UnsuccessMessage.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\UnsuccessMessage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-20T07:46:31.537Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 9,
+              "Title": "SuccessMessage.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\SuccessMessage.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\SuccessMessage.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\SuccessMessage.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\SuccessMessage.cs",
+              "ViewState": "AQIAABEAAAAAAAAAAAD4vx4AAAAAAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-20T07:17:02.912Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 10,
+              "Title": "SuccessMessage.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\SuccessMessage.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\SuccessMessage.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\SuccessMessage.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\SuccessMessage.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-20T07:11:03.119Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 11,
+              "Title": "CrystalReport6.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\CrystalReport6.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\CrystalReport6.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\CrystalReport6.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\CrystalReport6.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-08-19T06:20:48.242Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 12,
+              "Title": "AddMarks.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddMarks.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\AddMarks.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddMarks.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\AddMarks.cs",
+              "ViewState": "AQIAAAAAAAAAAAAAAAAAABAAAAAIAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-25T12:29:27.854Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "viewStudents.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\viewStudents.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\viewStudents.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\viewStudents.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\viewStudents.cs",
+              "ViewState": "AQIAAG0AAAAAAAAAAAAAAHoAAAARAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T03:39:57.661Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 13,
+              "Title": "viewStudents.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\viewStudents.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\viewStudents.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\viewStudents.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\viewStudents.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-13T02:50:45.359Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 14,
+              "Title": "CrystalReport4.resx",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\CrystalReport4.resx",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\CrystalReport4.resx",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\CrystalReport4.resx",
+              "RelativeToolTip": "WindowsFormsApp10\\CrystalReport4.resx",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.001005|",
+              "WhenOpened": "2024-07-24T13:40:01.757Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 15,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Program.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\Program.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Program.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\Program.cs",
+              "ViewState": "AQIAAAYAAAAAAAAAAAAAABIAAAA3AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-15T04:58:51.926Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 16,
+              "Title": "AddStudent.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddStudent.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\AddStudent.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddStudent.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\AddStudent.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-29T11:10:25.254Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 17,
+              "Title": "AddStudent.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddStudent.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\AddStudent.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddStudent.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\AddStudent.cs",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAAACEAAAAJAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-02T11:41:44.257Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 18,
+              "Title": "CrystalReport5.rpt",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\CrystalReport5.rpt",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\CrystalReport5.rpt",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\CrystalReport5.rpt",
+              "RelativeToolTip": "WindowsFormsApp10\\CrystalReport5.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPdSURBVDhPrZRbaBxVGMf/c9nd2Vuyu9nN5m7aStI2oWtSCBgtWgj10oe2D2Le1FRRBBEk\u002BCJo8amIIL5U0BfFF6mFalOs0CdrWqhJNkmTUEyyzaXuJpvsdXZ2dnauntmdbJvEvvkb/pxvZr7vP\u002Bec\u002BTj4XzEMg7LCCj39z7/y6vC7n1m3T2RtaWHi8ncXP7Bud8FaYwVPnS94pPeZgcihIBiGBkWuvfyzXcC0P9SsKrJ08\u002Br3XxbymaT1qgJjjRXaOrsiz518\u002BdyJSCv8Xid8HgcCXo7Ej1QQZciGrf7EswN9W\u002BlMLpva3hCLfNayAG2NNcw50RSFYklBtiAhs0diWYXXZcfxo23O4fMfXewbHHrNWx8IV6v/w7AGcSa\u002B\u002B0VebeVEXBuPgSezPT383qdDZ98YrRY9YYYmDKlm6KpkWsLvxhg2qTjaw14M9rRg4EgTBntbcKCtwel2OzmrbLchRUxoYmBe5kjTNAS6gHvGLK4LV/FD/lssUBMIB9xosuThbOSjj2z2GJr7txNTyGgpLGl/Y5G6j/viPH4VruAX4WfMKzOVD5qzN/Meh2ZcjRxRHZGPste7dIOGphuQjCKiUhTjpXFojAyH7oCmabjJ38Cl9FfIKCkYlLbPkG0\u002Bc/lFQI\u002BQOEg1cpGlDYP8TQVjxetYLi9DhYZcKYdCloeqqSQViKYn8f7GCL4\u002BdolsjrPqZMF\u002B8\u002BExV1lRfGleaY5tlP0zqzIu/JQC6\u002BtCOryCXDgKw6OD1hhIs2WU4xI6mjsx\u002BvrHaORCyFCCZVWFVgtri7qw/mebt3Br4BC73NPBIZGWEVsM4uFsL9KrByGyAkkkWxFX0cf24/zRt/FC6CQ8Ns\u002B\u002BJTM5tX47OrOwSp6vdbb6Q4c73Kc4O4tYUkN6MwRKDsLuT0HMJ/CU1I43B0bw1tBIxcjUZlpAdGpqYvavWzcqhrH524jN39FFxVZk65qebm1uOHeqP4BkXsc2r0NM\u002BWE8OAy7L4rPX/oEZyJnwZI22WmvZKaE6ejkxPTdqmGtbebu/oa529dgt7FwO\u002B3obnGgI2iDi2PgdzRg9MAFdLl6YZBcilSZKzXbj5whtVYzqRlKRR6lYp4kUzBbJ1cCNFJZ72Hhd9sRtIXB6nboul5b7uPaoWZoompAtghMLEuIZwxyhDFoD9LoDqvI8SISKQFxcnytb/E1lWS1cpjssOs8pGiGVw37yty61Ej\u002BC9cZouBlVTHoKKTWE7liOsvL0EpaucSbK6\u002BR2kqsWeFuw5YAN336eOCLsqK\u002BIxSl7rwgI54UZhaWtn9cXElOKqr28N6dMX7qjyuKVbIH4F/CwpxOdjf1iQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2024-07-26T17:20:51.785Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 19,
+              "Title": "Home.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Home.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\Home.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\Home.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\Home.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-26T03:38:05.13Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 20,
+              "Title": "report.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\report.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\report.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\report.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\report.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T13:43:13.593Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 21,
+              "Title": "StudentReports.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\StudentReports.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\StudentReports.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\StudentReports.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\StudentReports.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-02T15:50:31.106Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 22,
+              "Title": "AddMarks.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddMarks.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\AddMarks.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddMarks.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\AddMarks.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-25T12:11:07.222Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 23,
+              "Title": "AddTeacher.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddTeacher.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\AddTeacher.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddTeacher.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\AddTeacher.cs",
+              "ViewState": "AQIAAGIAAAAAAAAAAAAgwBIBAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-02T13:11:02.29Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 24,
+              "Title": "AddTeacher.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddTeacher.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\AddTeacher.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddTeacher.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\AddTeacher.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-29T13:55:16.022Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 25,
+              "Title": "AddClass.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddClass.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\AddClass.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddClass.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\AddClass.cs",
+              "ViewState": "AQIAABUBAAAAAAAAAAAgwCYBAAAZAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-29T14:39:51.174Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 26,
+              "Title": "CrystalReport4.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\CrystalReport4.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\CrystalReport4.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\CrystalReport4.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\CrystalReport4.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T13:39:58.915Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 27,
+              "Title": "CrystalReport4.rpt",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\CrystalReport4.rpt",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\CrystalReport4.rpt",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\CrystalReport4.rpt",
+              "RelativeToolTip": "WindowsFormsApp10\\CrystalReport4.rpt",
+              "Icon": "00000000-0000-0000-0000-000000000000.000000|iVBORw0KGgoAAAANSUhEUgAAABQAAAAUCAYAAACNiR0NAAAAAXNSR0IArs4c6QAAAARnQU1BAACxjwv8YQUAAAAJcEhZcwAADsMAAA7DAcdvqGQAAAPdSURBVDhPrZRbaBxVGMf/c9nd2Vuyu9nN5m7aStI2oWtSCBgtWgj10oe2D2Le1FRRBBEk\u002BCJo8amIIL5U0BfFF6mFalOs0CdrWqhJNkmTUEyyzaXuJpvsdXZ2dnauntmdbJvEvvkb/pxvZr7vP\u002Bec\u002BTj4XzEMg7LCCj39z7/y6vC7n1m3T2RtaWHi8ncXP7Bud8FaYwVPnS94pPeZgcihIBiGBkWuvfyzXcC0P9SsKrJ08\u002Br3XxbymaT1qgJjjRXaOrsiz518\u002BdyJSCv8Xid8HgcCXo7Ej1QQZciGrf7EswN9W\u002BlMLpva3hCLfNayAG2NNcw50RSFYklBtiAhs0diWYXXZcfxo23O4fMfXewbHHrNWx8IV6v/w7AGcSa\u002B\u002B0VebeVEXBuPgSezPT383qdDZ98YrRY9YYYmDKlm6KpkWsLvxhg2qTjaw14M9rRg4EgTBntbcKCtwel2OzmrbLchRUxoYmBe5kjTNAS6gHvGLK4LV/FD/lssUBMIB9xosuThbOSjj2z2GJr7txNTyGgpLGl/Y5G6j/viPH4VruAX4WfMKzOVD5qzN/Meh2ZcjRxRHZGPste7dIOGphuQjCKiUhTjpXFojAyH7oCmabjJ38Cl9FfIKCkYlLbPkG0\u002Bc/lFQI\u002BQOEg1cpGlDYP8TQVjxetYLi9DhYZcKYdCloeqqSQViKYn8f7GCL4\u002BdolsjrPqZMF\u002B8\u002BExV1lRfGleaY5tlP0zqzIu/JQC6\u002BtCOryCXDgKw6OD1hhIs2WU4xI6mjsx\u002BvrHaORCyFCCZVWFVgtri7qw/mebt3Br4BC73NPBIZGWEVsM4uFsL9KrByGyAkkkWxFX0cf24/zRt/FC6CQ8Ns\u002B\u002BJTM5tX47OrOwSp6vdbb6Q4c73Kc4O4tYUkN6MwRKDsLuT0HMJ/CU1I43B0bw1tBIxcjUZlpAdGpqYvavWzcqhrH524jN39FFxVZk65qebm1uOHeqP4BkXsc2r0NM\u002BWE8OAy7L4rPX/oEZyJnwZI22WmvZKaE6ejkxPTdqmGtbebu/oa529dgt7FwO\u002B3obnGgI2iDi2PgdzRg9MAFdLl6YZBcilSZKzXbj5whtVYzqRlKRR6lYp4kUzBbJ1cCNFJZ72Hhd9sRtIXB6nboul5b7uPaoWZoompAtghMLEuIZwxyhDFoD9LoDqvI8SISKQFxcnytb/E1lWS1cpjssOs8pGiGVw37yty61Ej\u002BC9cZouBlVTHoKKTWE7liOsvL0EpaucSbK6\u002BR2kqsWeFuw5YAN336eOCLsqK\u002BIxSl7rwgI54UZhaWtn9cXElOKqr28N6dMX7qjyuKVbIH4F/CwpxOdjf1iQAAAABJRU5ErkJggg==",
+              "WhenOpened": "2024-06-26T08:34:55.881Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 28,
+              "Title": "AddClass.cs [Design]",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddClass.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\AddClass.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddClass.cs [Design]",
+              "RelativeToolTip": "WindowsFormsApp10\\AddClass.cs [Design]",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-29T13:56:59.543Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 29,
+              "Title": "AddClass.Designer.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddClass.Designer.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\AddClass.Designer.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\AddClass.Designer.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\AddClass.Designer.cs",
+              "ViewState": "AQIAAIcAAAAAAAAAAAAgwJQAAAA6AAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-06-29T14:56:00.26Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 30,
+              "Title": "report.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\report.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\report.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\report.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\report.cs",
+              "ViewState": "AQIAABwAAAAAAAAAAAD4vyQAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-24T13:44:58.822Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 31,
+              "Title": "StudentReports.cs",
+              "DocumentMoniker": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\StudentReports.cs",
+              "RelativeDocumentMoniker": "WindowsFormsApp10\\StudentReports.cs",
+              "ToolTip": "D:\\cs\\WindowsFormsApp10\\WindowsFormsApp10\\StudentReports.cs",
+              "RelativeToolTip": "WindowsFormsApp10\\StudentReports.cs",
+              "ViewState": "AQIAAEgAAAAAAAAAAAAAAFIAAAAlAAAA",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2024-07-21T11:50:43.593Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
